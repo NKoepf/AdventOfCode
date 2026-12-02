@@ -13,8 +13,6 @@ class Day01 {
         fun run() {
             val input = File("2026/src/Day01/input.txt")
             val ids: Map<String, Int> = input.readLines().groupingBy { it }.eachCount()
-            println(ids)
-
 
             val top3: List<Map.Entry<String, Int>> = ids.entries.sortedByDescending { it.value }.take(3)
             val flop3: List<Map.Entry<String, Int>> = ids.entries.sortedBy { it.value }.take(3)
